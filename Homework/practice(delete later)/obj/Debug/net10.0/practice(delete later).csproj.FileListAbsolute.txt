@@ -1,0 +1,17 @@
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\bin\Debug\net10.0\practice(delete later).exe
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\bin\Debug\net10.0\practice(delete later).deps.json
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\bin\Debug\net10.0\practice(delete later).runtimeconfig.json
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\bin\Debug\net10.0\practice(delete later).runtimeconfig.dev.json
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\bin\Debug\net10.0\practice(delete later).dll
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\bin\Debug\net10.0\practice(delete later).pdb
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\obj\Debug\net10.0\practice(delete later).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\obj\Debug\net10.0\practice(delete later).AssemblyInfoInputs.cache
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\obj\Debug\net10.0\practice(delete later).AssemblyInfo.cs
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\obj\Debug\net10.0\practice(delete later).csproj.CoreCompileInputs.cache
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\obj\Debug\net10.0\practice(delete later).sourcelink.json
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\obj\Debug\net10.0\practice(delete later).dll
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\obj\Debug\net10.0\refint\practice(delete later).dll
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\obj\Debug\net10.0\practice(delete later).pdb
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\obj\Debug\net10.0\practice(delete later).genruntimeconfig.cache
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\obj\Debug\net10.0\ref\practice(delete later).dll
+C:\Users\Наталия\Desktop\KFU\Homework\practice(delete later)\obj\Debug\net10.0\practice.C5AFC467.Up2Date
